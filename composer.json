@@ -1,0 +1,29 @@
+{
+    "name": "myhayo/diversion",
+    "description": "项目间相互倒流",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Myhayo\\Diversion\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "fdw"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "illuminate/support": "^9.0|^10.0|^11.0",
+        "illuminate/database": "^9.0|^10.0|^11.0",
+        "illuminate/http": "^9.0|^10.0|^11.0",
+        "jenssegers/agent": "^2.6"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Myhayo\\Diversion\\DiversionServiceProvider"
+            ]
+        }
+    }
+}
